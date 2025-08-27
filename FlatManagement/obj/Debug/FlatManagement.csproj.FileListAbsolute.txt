@@ -1,0 +1,11 @@
+C:\Users\TECHNEZO\source\repos\FlatManagement\FlatManagement\bin\Debug\FlatManagement.dll
+C:\Users\TECHNEZO\source\repos\FlatManagement\FlatManagement\bin\Debug\FlatManagement.pdb
+C:\Users\TECHNEZO\source\repos\FlatManagement\FlatManagement\obj\Debug\FlatManagement.csproj.AssemblyReference.cache
+C:\Users\TECHNEZO\source\repos\FlatManagement\FlatManagement\obj\Debug\FlatManagement.dashboard.resources
+C:\Users\TECHNEZO\source\repos\FlatManagement\FlatManagement\obj\Debug\FlatManagement.MainForm.resources
+C:\Users\TECHNEZO\source\repos\FlatManagement\FlatManagement\obj\Debug\FlatManagement.Properties.Resources.resources
+C:\Users\TECHNEZO\source\repos\FlatManagement\FlatManagement\obj\Debug\FlatManagement.UserControl1.resources
+C:\Users\TECHNEZO\source\repos\FlatManagement\FlatManagement\obj\Debug\FlatManagement.csproj.GenerateResource.cache
+C:\Users\TECHNEZO\source\repos\FlatManagement\FlatManagement\obj\Debug\FlatManagement.csproj.CoreCompileInputs.cache
+C:\Users\TECHNEZO\source\repos\FlatManagement\FlatManagement\obj\Debug\FlatManagement.dll
+C:\Users\TECHNEZO\source\repos\FlatManagement\FlatManagement\obj\Debug\FlatManagement.pdb

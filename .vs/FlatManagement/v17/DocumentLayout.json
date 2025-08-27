@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFE36647-F06D-4C47-8235-F02C6B84206A}|FlatManagement\\FlatManagement.csproj|C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\flatmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BFE36647-F06D-4C47-8235-F02C6B84206A}|FlatManagement\\FlatManagement.csproj|solutionrelative:flatmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFE36647-F06D-4C47-8235-F02C6B84206A}|FlatManagement\\FlatManagement.csproj|c:\\users\\technezo\\source\\repos\\flatmanagement\\flatmanagement\\usercontrol1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BFE36647-F06D-4C47-8235-F02C6B84206A}|FlatManagement\\FlatManagement.csproj|solutionrelative:flatmanagement\\usercontrol1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFE36647-F06D-4C47-8235-F02C6B84206A}|FlatManagement\\FlatManagement.csproj|C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\flatmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BFE36647-F06D-4C47-8235-F02C6B84206A}|FlatManagement\\FlatManagement.csproj|solutionrelative:flatmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFE36647-F06D-4C47-8235-F02C6B84206A}|FlatManagement\\FlatManagement.csproj|C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\flatmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFE36647-F06D-4C47-8235-F02C6B84206A}|FlatManagement\\FlatManagement.csproj|solutionrelative:flatmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFE36647-F06D-4C47-8235-F02C6B84206A}|FlatManagement\\FlatManagement.csproj|C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\flatmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFE36647-F06D-4C47-8235-F02C6B84206A}|FlatManagement\\FlatManagement.csproj|solutionrelative:flatmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\FlatManagement\\MainForm.cs",
+              "RelativeDocumentMoniker": "FlatManagement\\MainForm.cs",
+              "ToolTip": "C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\FlatManagement\\MainForm.cs",
+              "RelativeToolTip": "FlatManagement\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T15:57:51.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\FlatManagement\\dashboard.cs",
+              "RelativeDocumentMoniker": "FlatManagement\\dashboard.cs",
+              "ToolTip": "C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\FlatManagement\\dashboard.cs",
+              "RelativeToolTip": "FlatManagement\\dashboard.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAASwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T15:37:56.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\FlatManagement\\MainForm.cs",
+              "RelativeDocumentMoniker": "FlatManagement\\MainForm.cs",
+              "ToolTip": "C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\FlatManagement\\MainForm.cs [Design]",
+              "RelativeToolTip": "FlatManagement\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T14:59:04.121Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\FlatManagement\\dashboard.cs",
+              "RelativeDocumentMoniker": "FlatManagement\\dashboard.cs",
+              "ToolTip": "C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\FlatManagement\\dashboard.cs [Design]",
+              "RelativeToolTip": "FlatManagement\\dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T15:33:25.144Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserControl1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\FlatManagement\\UserControl1.cs",
+              "RelativeDocumentMoniker": "FlatManagement\\UserControl1.cs",
+              "ToolTip": "C:\\Users\\TECHNEZO\\source\\repos\\FlatManagement\\FlatManagement\\UserControl1.cs [Design]",
+              "RelativeToolTip": "FlatManagement\\UserControl1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T15:24:48.629Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
